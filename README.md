@@ -12,13 +12,6 @@ Amman Institute of Technology.
 
 ### What I'm building
 
-**🍳 [Fridge Roulette](https://github.com/bala-06/fridge-roulette)** — [fridge.balakrishnan.me](https://fridge.balakrishnan.me)
-Type what's left in your fridge and Amazon Bedrock (Nova Lite) invents dinner — a
-named dish, steps, cook time, and honest swaps for what you don't have. Nothing is
-looked up; every recipe is generated. Built for the AWS Builder Center Weekend
-Creative Challenge.
-`Bedrock · Lambda · API Gateway · S3 · CloudFront`
-
 **📱 [Serverless QR Generator & URL Shortener](https://github.com/bala-06/serverless-qr-shortener)** — [qr.balakrishnan.me](https://qr.balakrishnan.me)
 Dynamic QR codes and short links you can edit after printing, with scan tracking,
 password protection and expiry. Auth, a data model and rate limits — entirely on the
